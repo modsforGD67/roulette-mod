@@ -1,5 +1,4 @@
 name: Build Roulette Mod
-
 on:
   push:
     branches: [ "**" ]
