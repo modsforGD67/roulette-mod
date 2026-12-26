@@ -1,0 +1,8 @@
+{
+    "id": "you.level-roulette",
+    "name": "Level Roulette",
+    "version": "v1.0.0",
+    "developer": "You",
+    "description": "Рулетка из онлайн-уровней по списку ID",
+    "tags": []
+}
