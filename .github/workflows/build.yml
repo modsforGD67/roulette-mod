@@ -1,18 +1,1 @@
-name: Build Roulette Mod
-on:
-  push:
-    branches: [ "**" ]
-  workflow_dispatch:
 
-jobs:
-  build:
-    runs-on: windows-latest
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Geode
-        uses: geode-sdk/set-up-geode-action@main
-
-      - name: Build mod
-        uses: geode-sdk/build-geode-mod@main
