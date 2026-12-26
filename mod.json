@@ -1,8 +1,8 @@
 {
-    "id": "you.level-roulette",
-    "name": "Level Roulette",
-    "version": "v1.0.0",
-    "developer": "You",
-    "description": "Рулетка из онлайн-уровней по списку ID",
+    "id": "modsforgd67.roulette",
+    "name": "Roulette",
+    "version": "1.0.0",
+    "developer": "modsforGD67",
+    "description": "Roulette button in the main menu",
     "tags": []
 }
